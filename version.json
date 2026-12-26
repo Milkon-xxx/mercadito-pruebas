@@ -1,0 +1,50 @@
+{
+  "codigo": 36,
+  "version": "0.33.0",
+  "notas": [
+    "Ajustes: barras de Sonidos, Música y Vibración, de Apagado a 100",
+    "Las mismas barras en la pausa, sin salir del nivel",
+    "Puedes quitar los sonidos y dejar la música"
+  ],
+  "fecha": "2026-12-26",
+  "tamReal": 168774729,
+  "sha256Real": "c106be05be4763db556b630816bce99eacd6199eead7dd39a8cc94af15e3a9d8",
+  "trozos": [
+    {
+      "archivo": "mercadito-0.33.0.apk.1",
+      "tam": 50331648
+    },
+    {
+      "archivo": "mercadito-0.33.0.apk.2",
+      "tam": 50331648
+    },
+    {
+      "archivo": "mercadito-0.33.0.apk.3",
+      "tam": 50331648
+    },
+    {
+      "archivo": "mercadito-0.33.0.apk.4",
+      "tam": 17779785
+    }
+  ],
+  "parches": [
+    {
+      "de": 35,
+      "tamDe": 168733043,
+      "archivo": "mercadito-35-36.parche",
+      "tam": 21200002
+    },
+    {
+      "de": 34,
+      "tamDe": 168669299,
+      "archivo": "mercadito-34-36.parche",
+      "tam": 21933280
+    },
+    {
+      "de": 33,
+      "tamDe": 167345178,
+      "archivo": "mercadito-33-36.parche",
+      "tam": 23563406
+    }
+  ]
+}
