@@ -1,0 +1,52 @@
+{
+  "codigo": 82,
+  "version": "0.63.0",
+  "notas": [
+    "🥐 Tres niveles nuevos en la Panadería, 👵 dos clientas que esperan su pan y 🍞 una masa que crece"
+  ],
+  "fecha": "2027-01-01",
+  "tamReal": 235169455,
+  "sha256Real": "749326537504a0f77311faaaf7b1b45f7da23946dfd1b52dd6b46be29c97368e",
+  "trozos": [
+    {
+      "archivo": "mercadito-0.63.0.apk.1",
+      "tam": 50331648
+    },
+    {
+      "archivo": "mercadito-0.63.0.apk.2",
+      "tam": 50331648
+    },
+    {
+      "archivo": "mercadito-0.63.0.apk.3",
+      "tam": 50331648
+    },
+    {
+      "archivo": "mercadito-0.63.0.apk.4",
+      "tam": 50331648
+    },
+    {
+      "archivo": "mercadito-0.63.0.apk.5",
+      "tam": 33842863
+    }
+  ],
+  "parches": [
+    {
+      "de": 81,
+      "tamDe": 231230688,
+      "archivo": "mercadito-81-82.parche",
+      "tam": 28038426
+    },
+    {
+      "de": 80,
+      "tamDe": 230646560,
+      "archivo": "mercadito-80-82.parche",
+      "tam": 28602771
+    },
+    {
+      "de": 79,
+      "tamDe": 230624432,
+      "archivo": "mercadito-79-82.parche",
+      "tam": 28733444
+    }
+  ]
+}
